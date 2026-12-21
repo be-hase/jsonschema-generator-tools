@@ -7,7 +7,7 @@ package dev.hsbrysk.jsonschema
 const val KOTLIN_VERSION = "2.5.0"
 
 // renovate: datasource=maven depName=tools.jackson.core:jackson-databind
-const val JACKSON_VERSION = "3.3.0"
+const val JACKSON_VERSION = "3.3.1"
 
 // renovate: datasource=maven depName=jakarta.validation:jakarta.validation-api
 const val JAKARTA_VALIDATION_VERSION = "3.1.1"
