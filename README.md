@@ -6,6 +6,8 @@ Gradle plugin and others for [victools/jsonschema-generator](https://github.com/
 
 By using this Gradle plugin, you can generate a JSON Schema from a Java class.
 
+Upgrading from v1? See the [migration guide](MIGRATION.md).
+
 ## Getting Start
 
 For example, if you want to generate a JSON Schema from the following Java class.
