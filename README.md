@@ -98,7 +98,7 @@ jsonschemaGenerator {
         // Options to enable
         // See https://github.com/victools/jsonschema-generator/blob/3d8c8ff1af451b6465be76a562956f5ec30ed2c4/jsonschema-module-jakarta-validation/src/main/java/com/github/victools/jsonschema/module/jakarta/validation/JakartaValidationOption.java
         // Default: empty
-        jakartaValidationOptions = false
+        jakartaValidationOptions = setOf(...)
 
         // Whether to enable the Swagger2 module or not
         // See https://victools.github.io/jsonschema-generator/#swagger-2-module
